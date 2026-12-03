@@ -1,0 +1,8 @@
+{
+  "valid": {"first_name": "Juan", "last_name": "Ruiz", "postal_code": "1013"},
+  "invalid": [
+    {"first_name": "", "last_name": "Ruiz", "postal_code": "1013", "message": "First Name is required"},
+    {"first_name": "Juan", "last_name": "", "postal_code": "1013", "message": "Last Name is required"},
+    {"first_name": "Juan", "last_name": "Ruiz", "postal_code": "", "message": "Postal Code is required"}
+  ]
+}
